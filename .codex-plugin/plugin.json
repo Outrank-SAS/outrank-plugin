@@ -1,0 +1,47 @@
+{
+  "name": "outrank",
+  "version": "1.0.0",
+  "description": "Grow organic traffic from your coding agent with Outrank's hosted MCP server: plan SEO keywords, write and publish articles to your site, refresh declining pages, and read Search Console, internal-linking and backlink data. Sign in with your Outrank account on first connect.",
+  "author": {
+    "name": "Outrank SAS",
+    "email": "support@outrank.so",
+    "url": "https://www.outrank.so"
+  },
+  "homepage": "https://www.outrank.so",
+  "repository": "https://github.com/Outrank-SAS/outrank-plugin",
+  "license": "MIT",
+  "keywords": [
+    "outrank",
+    "seo",
+    "seo articles",
+    "keywords",
+    "search console",
+    "backlinks",
+    "content",
+    "blog",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Outrank",
+    "shortDescription": "Plan, write and publish SEO articles",
+    "developerName": "Outrank SAS",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Show my Search Console clicks for the last 28 days and the pages that lost the most traffic.",
+      "Plan 10 keywords worth writing about for my site and schedule them.",
+      "Refresh my three articles that lost the most clicks this month."
+    ],
+    "websiteURL": "https://www.outrank.so",
+    "longDescription": "Outrank gives Codex your site's organic growth through the hosted Outrank MCP server. Plan keywords, generate SEO articles and publish them to WordPress, Webflow, Shopify, Framer, Notion or a hosted Outrank Blog, rewrite pages that lose clicks, and read Google Search Console, internal-linking and backlink data.\n\nSign in with your Outrank account through OAuth. Anything that spends money or publishes on your site needs your explicit yes.",
+    "privacyPolicyURL": "https://www.outrank.so/privacy-policy",
+    "termsOfServiceURL": "https://www.outrank.so/terms-of-use",
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}
