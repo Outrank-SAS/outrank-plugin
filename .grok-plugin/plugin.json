@@ -1,0 +1,26 @@
+{
+  "name": "outrank",
+  "displayName": "Outrank",
+  "version": "1.0.0",
+  "description": "Grow organic traffic from your coding agent with Outrank's hosted MCP server: plan SEO keywords, write and publish articles to your site, refresh declining pages, and read Search Console, internal-linking and backlink data. Sign in with your Outrank account on first connect.",
+  "author": {
+    "name": "Outrank SAS",
+    "email": "support@outrank.so",
+    "url": "https://www.outrank.so"
+  },
+  "homepage": "https://www.outrank.so",
+  "repository": "https://github.com/Outrank-SAS/outrank-plugin",
+  "license": "MIT",
+  "keywords": [
+    "outrank",
+    "seo",
+    "seo articles",
+    "keywords",
+    "search console",
+    "backlinks",
+    "content",
+    "blog",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}
